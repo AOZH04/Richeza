@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Richeza — Сиропы, топпинги и концентраты для HoReCa</title>
+	<meta name="description"
+		content="Производство и продажа фруктовых сиропов, топпингов и концентратов. Бесплатная доставка по Ташкенту в течение 24 часов.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+	<!-- <div class="page_deco" aria-hidden="true">
+		<div class="deco_circle deco_circle--1" data-speed="0.02" data-scale="0.00006"></div>
+		<div class="deco_circle deco_circle--2" data-speed="0.04" data-scale="0.00008"></div>
+		<div class="deco_circle deco_circle--3" data-speed="0.03" data-scale="0.00005"></div>
+		<div class="deco_circle deco_circle--4" data-speed="0.025" data-scale="0.00007"></div>
+		<div class="deco_circle deco_circle--5" data-speed="0.045" data-scale="0.00007"></div>
+		<div class="deco_circle deco_circle--6" data-speed="0.035" data-scale="0.00005"></div>
+	</div> -->
+	<header class="header" id="header">
+		<div class="header_main">
+			<div class="header_main_inner">
+				<a href="/" class="header_logo">
+					<img src="img/logo.png" alt="Richeza" width="158" height="78">
+				</a>
+				<form class="header_search" role="search" onsubmit="return false;">
+					<input type="search" class="header_search_input" placeholder="Поиск товаров...">
+					<button type="submit" class="header_search_btn" aria-label="Найти">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<circle cx="11" cy="11" r="8"/>
+							<line x1="21" y1="21" x2="16.65" y2="16.65"/>
+						</svg>
+					</button>
+				</form>
+				<div class="header_actions">
+					<a href="tel:+998901234567" class="header_phone">+998 90 123-45-67</a>
+					<button class="wishlist_btn" aria-label="Избранное">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+						</svg>
+						<span class="wishlist_badge" aria-label="Товаров в избранном">0</span>
+					</button>
+					<button class="cart_btn" aria-label="Корзина">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+							<line x1="3" y1="6" x2="21" y2="6"/>
+							<path d="M16 10a4 4 0 01-8 0"/>
+						</svg>
+						<span class="cart_badge" aria-label="Товаров в корзине">0</span>
+					</button>
+					<button class="burger_btn" aria-label="Меню" aria-expanded="false">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+				</div>
+			</div>
+		</div>
+		<nav class="header_nav" aria-label="Основная навигация">
+			<div class="header_nav_inner">
+				<ul class="menu">
+					<li class="menu-item menu-item-has-children">
+						<a href="catalog.html" class="nav_link">Каталог</a>
+						<ul class="sub-menu">
+							<li class="menu-item"><a href="catalog.html?cat=syrups">Сиропы</a></li>
+							<li class="menu-item"><a href="catalog.html?cat=toppings">Топпинги</a></li>
+							<li class="menu-item"><a href="catalog.html?cat=concentrates">Концентраты</a></li>
+							<li class="menu-item"><a href="catalog.html?cat=coffee">Кофе</a></li>
+						</ul>
+					</li>
+					<li class="menu-item"><a href="#about" class="nav_link">О нас</a></li>
+					<li class="menu-item"><a href="#advantages" class="nav_link">Преимущества</a></li>
+					<li class="menu-item"><a href="delivery.html" class="nav_link">Доставка</a></li>
+					<li class="menu-item"><a href="#cta" class="nav_link">Контакты</a></li>
+				</ul>
+			</div>
+		</nav>
+	</header>
+
+	<section class="hero" id="home">
+		<div class="hero_bg" aria-hidden="true"></div>
+		<div class="hero_inner">
+			<div class="hero_content">
+				<div class="hero_badge">
+					<span class="badge_dot"></span>
+					<span>Производство в Ташкенте</span>
+				</div>
+				<h1 class="hero_title">
+					Вкус, который
+					<span class="accent">делает бизнес</span>
+					успешным
+				</h1>
+				<p class="hero_desc">
+					Сиропы, топпинги и концентраты для кофеен, ресторанов и кондитерских.
+					Качество премиум-класса по доступной цене — доставим за 24 часа.
+				</p>
+				<div class="hero_actions">
+					<a href="#categories" class="btn btn--primary btn--lg">
+						Смотреть каталог
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+							<path d="M5 12h14M12 5l7 7-7 7" />
+						</svg>
+					</a>
+					<a href="#cta" class="btn btn--outline btn--lg">Оставить заявку</a>
+				</div>
+				<div class="hero_stats">
+					<div class="hero_stat">
+						<span class="stat_value">50+</span>
+						<span class="stat_label">вкусов сиропов</span>
+					</div>
+					<div class="hero_stat">
+						<span class="stat_value">8+</span>
+						<span class="stat_label">лет на рынке</span>
+					</div>
+					<div class="hero_stat">
+						<span class="stat_value">24ч</span>
+						<span class="stat_label">доставка</span>
+					</div>
+				</div>
+			</div>
+			<div class="hero_visual">
+				<div class="hero_glow" aria-hidden="true"></div>
+				<div class="swiper hero_swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<img src="img/bannerimg.png" alt="Продукция Richeza" class="hero_bottles">
+						</div>
+						<div class="swiper-slide">
+							<img src="img/bannerimg2.png" alt="Продукция Richeza" class="hero_bottles">
+						</div>
+						<div class="swiper-slide">
+							<img src="img/bannerimg3.png" alt="Продукция Richeza" class="hero_bottles">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="categories" id="categories">
+		<div class="categories_inner">
+			<div class="section_header fade_in">
+				<h2 class="section_title">Наш <span>каталог</span></h2>
+				<p class="section_subtitle">Профессиональные ингредиенты для создания напитков и десертов</p>
+			</div>
+			<div class="categories_grid">
+				<a href="catalog.html?cat=syrups" class="category_card fade_in">
+					<img class="category_card_image" src="img/cat1.jpg" alt="Сиропы">
+					<div class="category_card_gradient"></div>
+					<div class="category_card_overlay"></div>
+					<div class="category_card_body">
+						<h3 class="category_card_title">Сиропы</h3>
+						<p class="category_card_count">50+ вкусов · 1 л</p>
+						<span class="category_card_btn">
+							Смотреть
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+								<path d="M5 12h14M12 5l7 7-7 7" />
+							</svg>
+						</span>
+					</div>
+				</a>
+				<a href="catalog.html?cat=toppings" class="category_card fade_in">
+					<img class="category_card_image" src="img/cat2.png" alt="Топпинги">
+					<div class="category_card_gradient"></div>
+					<div class="category_card_overlay"></div>
+					<div class="category_card_body">
+						<h3 class="category_card_title">Топпинги</h3>
+						<p class="category_card_count">Шоколад, карамель, фруктовые</p>
+						<span class="category_card_btn">
+							Смотреть
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+								<path d="M5 12h14M12 5l7 7-7 7" />
+							</svg>
+						</span>
+					</div>
+				</a>
+				<a href="catalog.html?cat=concentrates" class="category_card fade_in">
+					<img class="category_card_image" src="img/cat3.png" alt="Концентраты">
+					<div class="category_card_gradient"></div>
+					<div class="category_card_overlay"></div>
+					<div class="category_card_body">
+						<h3 class="category_card_title">Концентраты</h3>
+						<p class="category_card_count">Для напитков и десертов</p>
+						<span class="category_card_btn">
+							Смотреть
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+								<path d="M5 12h14M12 5l7 7-7 7" />
+							</svg>
+						</span>
+					</div>
+				</a>
+				<a href="catalog.html?cat=coffee" class="category_card fade_in">
+					<img class="category_card_image" src="img/cat4.png" alt="Кофе">
+					<div class="category_card_gradient"></div>
+					<div class="category_card_overlay"></div>
+					<div class="category_card_body">
+						<h3 class="category_card_title">Кофе</h3>
+						<p class="category_card_count">Арабика, робуста · 1 кг</p>
+						<span class="category_card_btn">
+							Смотреть
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+								<path d="M5 12h14M12 5l7 7-7 7" />
+							</svg>
+						</span>
+					</div>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="featured" id="featured">
+		<div class="featured_inner">
+			<div class="featured_header fade_in">
+				<div>
+					<h2 class="section_title">Популярные <span>товары</span></h2>
+					<p class="section_subtitle" style="margin-top:8px">Самые востребованные позиции среди наших клиентов</p>
+				</div>
+				<a href="catalog.html" class="btn btn--dark">Весь каталог</a>
+			</div>
+			<div class="products_grid">
+				<div class="product_card fade_in" data-id="syrup-strawberry">
+					<div class="product_card_image_wrap">
+						<img src="img/c1.jpg" alt="Клубника" loading="lazy">
+						<div class="product_card_overlay"></div>
+						<span class="product_card_badge">Хит</span>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Сиропы</span>
+						<h3 class="product_card_title">Клубника</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">75 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="syrup-caramel">
+					<div class="product_card_image_wrap">
+						<img src="img/c2.jpg" alt="Карамель" loading="lazy">
+						<div class="product_card_overlay"></div>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Сиропы</span>
+						<h3 class="product_card_title">Карамель</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">75 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="syrup-vanilla">
+					<div class="product_card_image_wrap">
+						<img src="img/c3.jpg" alt="Ваниль" loading="lazy">
+						<div class="product_card_overlay"></div>
+						<span class="product_card_badge">Новинка</span>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Сиропы</span>
+						<h3 class="product_card_title">Ваниль</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">75 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="topping-chocolate">
+					<div class="product_card_image_wrap">
+						<img src="img/c1.jpg" alt="Шоколадный топпинг" loading="lazy">
+						<div class="product_card_overlay"></div>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Топпинги</span>
+						<h3 class="product_card_title">Шоколадный топпинг</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">75 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="syrup-sugar">
+					<div class="product_card_image_wrap">
+						<img src="img/c2.jpg" alt="Сахарный сироп" loading="lazy">
+						<div class="product_card_overlay"></div>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Сиропы</span>
+						<h3 class="product_card_title">Сахарный</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">50 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="syrup-mango">
+					<div class="product_card_image_wrap">
+						<img src="img/c1.jpg" alt="Манго" loading="lazy">
+						<div class="product_card_overlay"></div>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Сиропы</span>
+						<h3 class="product_card_title">Манго</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">75 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="concentrate-lemon">
+					<div class="product_card_image_wrap">
+						<img src="img/c3.jpg" alt="Лимонный концентрат" loading="lazy">
+						<div class="product_card_overlay"></div>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Концентраты</span>
+						<h3 class="product_card_title">Лимонный концентрат</h3>
+						<p class="product_card_volume">1 литр</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">75 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="product_card fade_in" data-id="coffee-espresso">
+					<div class="product_card_image_wrap">
+						<img src="img/c2.jpg" alt="Эспрессо бленд" loading="lazy">
+						<div class="product_card_overlay"></div>
+					</div>
+					<div class="product_card_body">
+						<span class="product_card_category">Кофе</span>
+						<h3 class="product_card_title">Эспрессо бленд</h3>
+						<p class="product_card_volume">1 кг</p>
+						<div class="product_card_footer">
+							<div class="product_card_price">280 000 <span>сум</span></div>
+							<button class="add_to_cart_btn" aria-label="Добавить в корзину">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+									<line x1="3" y1="6" x2="21" y2="6" />
+									<path d="M16 10a4 4 0 01-8 0" />
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="advantages" id="advantages">
+		<div class="advantages_inner">
+			<div class="section_header section_header--center fade_in" style="color:white">
+				<h2 class="section_title" style="color:white">Почему выбирают <span>Richeza</span></h2>
+				<p class="section_subtitle" style="color:rgba(255,255,255,0.65);margin:12px auto 0">Мы работаем с 2016 года
+					и знаем, что важно для вашего бизнеса</p>
+			</div>
+			<div class="advantages_grid">
+				<div class="advantage_item fade_in">
+					<div class="advantage_icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+						</svg>
+					</div>
+					<h3 class="advantage_title">Качество премиум</h3>
+					<p class="advantage_desc">Контроль качества на каждом этапе</p>
+				</div>
+				<div class="advantage_item fade_in">
+					<div class="advantage_icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<circle cx="12" cy="12" r="10" />
+							<polyline points="12 6 12 12 16 14" />
+						</svg>
+					</div>
+					<h3 class="advantage_title">Доставка 24 часа</h3>
+					<p class="advantage_desc">Быстрая доставка по всему Ташкенту</p>
+				</div>
+				<div class="advantage_item fade_in">
+					<div class="advantage_icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M20 12V22H4V12" />
+							<path d="M22 7H2v5h20V7z" />
+							<path d="M12 22V7" />
+							<path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z" />
+							<path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z" />
+						</svg>
+					</div>
+					<h3 class="advantage_title">Бесплатно</h3>
+					<p class="advantage_desc">Бесплатная доставка по городу</p>
+				</div>
+				<div class="advantage_item fade_in">
+					<div class="advantage_icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<line x1="12" y1="1" x2="12" y2="23" />
+							<path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+						</svg>
+					</div>
+					<h3 class="advantage_title">Доступная цена</h3>
+					<p class="advantage_desc">Лучшее соотношение цены и качества</p>
+				</div>
+				<div class="advantage_item fade_in">
+					<div class="advantage_icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+							<polyline points="9 22 9 12 15 12 15 22" />
+						</svg>
+					</div>
+					<h3 class="advantage_title">Локальное производство</h3>
+					<p class="advantage_desc">Производим в Ташкенте</p>
+				</div>
+				<div class="advantage_item fade_in">
+					<div class="advantage_icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+							<path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+							<circle cx="9" cy="7" r="4" />
+							<path d="M23 21v-2a4 4 0 00-3-3.87" />
+							<path d="M16 3.13a4 4 0 010 7.75" />
+						</svg>
+					</div>
+					<h3 class="advantage_title">Индивидуальный подход</h3>
+					<p class="advantage_desc">Работаем с каждым клиентом лично</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="about" id="about">
+		<div class="about_inner">
+			<div class="about_image_wrap fade_in">
+				<img src="img/richeza.png" alt="О компании Richeza"
+					style="width:100%;height:100%;object-fit:cover;border-radius:20px">
+				<div class="about_image_card">
+					<div class="about_card_value">2016</div>
+					<div class="about_card_label">год основания компании</div>
+				</div>
+			</div>
+			<div class="about_content fade_in">
+				<div class="section_header">
+					<h2 class="section_title">О компании <span>Richeza</span></h2>
+					<p class="section_subtitle">Мы производим и поставляем профессиональные ингредиенты для HoReCa и
+						розничных клиентов с 2016 года.</p>
+				</div>
+				<ul class="about_list">
+					<li class="about_list_item">Более 50 вкусов сиропов собственного производства</li>
+					<li class="about_list_item">Топпинги, концентраты и ингредиенты для напитков и десертов</li>
+					<li class="about_list_item">Срок годности продукции — 12 месяцев</li>
+					<li class="about_list_item">Поставляем в кофейни, рестораны и кондитерские по всему Ташкенту</li>
+					<li class="about_list_item">Гибкость в работе и быстрый отклик менеджеров</li>
+					<li class="about_list_item">Обмен или возврат при браке — без лишних вопросов</li>
+				</ul>
+				<a href="#cta" class="btn btn--primary">Стать клиентом</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="cta" id="cta">
+		<div class="cta_inner">
+			<div class="section_header section_header--center fade_in">
+				<h2 class="section_title">Оставьте <span>заявку</span></h2>
+				<p class="section_subtitle">Наш менеджер свяжется с вами в течение 30 минут и подберёт нужный ассортимент
+				</p>
+			</div>
+			<div class="cart_summary_block fade_in">
+				<div class="cart_summary_title">Ваш заказ</div>
+				<div class="cart_summary_list"></div>
+				<div class="cart_summary_total">
+					<span>Итого:</span>
+					<span>0 сум</span>
+				</div>
+			</div>
+			<form class="cta_form fade_in" novalidate>
+				<input type="hidden" name="cart_data">
+				<div class="form_group">
+					<input class="form_input" type="text" name="name" placeholder="Ваше имя" autocomplete="name">
+					<span class="form_error" data-error="name"></span>
+				</div>
+				<div class="form_group">
+					<input class="form_input" type="tel" name="phone" placeholder="+998 XX XXX-XX-XX" autocomplete="tel">
+					<span class="form_error" data-error="phone"></span>
+				</div>
+				<button type="submit" class="btn btn--primary">Отправить заявку</button>
+			</form>
+			<p class="cta_note">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="footer_inner">
+			<div class="footer_top">
+				<div class="footer_brand">
+					<a href="/" class="footer_logo">
+						<img src="img/logo.png" alt="Richeza" width="158" height="78">
+					</a>
+					<p class="footer_desc">Производство и продажа сиропов, топпингов и концентратов для кофеен, ресторанов и
+						кондитерских.</p>
+					<div class="footer_socials">
+						<a href="#" class="social_link" aria-label="Instagram">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+								<rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+								<circle cx="12" cy="12" r="4.5" />
+								<circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+							</svg>
+						</a>
+						<a href="#" class="social_link" aria-label="Telegram">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+								<path
+									d="M21.198 2.433a2.242 2.242 0 00-1.022.215l-17 7a2.246 2.246 0 00.152 4.145l4 1.25 2.5 7.5a2.25 2.25 0 003.993.336l2.144-3.215 4.18 3.272a2.246 2.246 0 003.503-1.51l2.5-17a2.242 2.242 0 00-4.95-.993z" />
+							</svg>
+						</a>
+						<a href="#" class="social_link" aria-label="Facebook">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+								<path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+							</svg>
+						</a>
+					</div>
+				</div>
+				<div>
+					<h4 class="footer_col_title">Каталог</h4>
+					<ul class="footer_nav_list">
+						<li><a href="catalog.html?cat=syrups" class="footer_nav_link">Сиропы</a></li>
+						<li><a href="catalog.html?cat=toppings" class="footer_nav_link">Топпинги</a></li>
+						<li><a href="catalog.html?cat=concentrates" class="footer_nav_link">Концентраты</a></li>
+						<li><a href="catalog.html?cat=coffee" class="footer_nav_link">Кофе</a></li>
+						<li><a href="catalog.html?cat=ice" class="footer_nav_link">Лёд</a></li>
+					</ul>
+				</div>
+				<div>
+					<h4 class="footer_col_title">Компания</h4>
+					<ul class="footer_nav_list">
+						<li><a href="about.html" class="footer_nav_link">О нас</a></li>
+						<li><a href="delivery.html" class="footer_nav_link">Доставка и оплата</a></li>
+						<li><a href="contacts.html" class="footer_nav_link">Контакты</a></li>
+					</ul>
+				</div>
+				<div class="footer_contacts">
+					<h4 class="footer_col_title">Контакты</h4>
+					<div class="footer_contact_item">
+						<span class="footer_contact_label">Телефон</span>
+						<a href="tel:+998901234567" class="footer_contact_value">+998 90 123-45-67</a>
+					</div>
+					<div class="footer_contact_item">
+						<span class="footer_contact_label">Telegram</span>
+						<a href="https://t.me/Richeza" class="footer_contact_value">@Richeza</a>
+					</div>
+					<div class="footer_contact_item">
+						<span class="footer_contact_label">Доставка</span>
+						<span class="footer_contact_value" style="cursor:default">Бесплатно · 24 часа</span>
+					</div>
+				</div>
+			</div>
+			<div class="footer_bottom">
+				<span class="footer_copy">© 2026 Richeza. Все права защищены.</span>
+				<div class="footer_bottom_links">
+					<a href="#" class="footer_bottom_link">Политика конфиденциальности</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<div class="cart_overlay" id="cartOverlay">
+		<div class="cart_panel">
+			<div class="cart_panel_header">
+				<div style="display:flex;align-items:center">
+					<h2 class="cart_panel_title">Корзина</h2>
+					<span class="cart_panel_count"></span>
+				</div>
+				<button class="cart_panel_close" aria-label="Закрыть корзину">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+						<line x1="18" y1="6" x2="6" y2="18" />
+						<line x1="6" y1="6" x2="18" y2="18" />
+					</svg>
+				</button>
+			</div>
+			<div class="cart_panel_body"></div>
+			<div class="cart_panel_footer" style="display:none">
+				<div class="cart_total_row">
+					<span class="cart_total_label">Итого:</span>
+					<span class="cart_total_value">0 сум</span>
+				</div>
+				<button class="btn btn--primary btn--full cart_go_form_btn">Оформить заявку</button>
+			</div>
+		</div>
+	</div>
+
+	<div class="modal_overlay" role="dialog" aria-modal="true" aria-labelledby="modal_title">
+		<div class="modal">
+			<button class="modal_close" aria-label="Закрыть">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+					<line x1="18" y1="6" x2="6" y2="18" />
+					<line x1="6" y1="6" x2="18" y2="18" />
+				</svg>
+			</button>
+			<div class="modal_icon">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+					<polyline points="20 6 9 17 4 12" />
+				</svg>
+			</div>
+			<h2 class="modal_title" id="modal_title">Заявка принята!</h2>
+			<p class="modal_text">Наш менеджер свяжется с вами в течение 30 минут. Спасибо за обращение!</p>
+		</div>
+	</div>
+
+	<script src="js/swiper-bundle.min.js"></script>
+	<script src="js/cart.js"></script>
+	<script src="js/form.js"></script>
+	<script src="js/main.js"></script>
+</body>
+
+</html>
